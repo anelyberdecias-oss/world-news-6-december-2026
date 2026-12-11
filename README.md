@@ -1,3 +1,7 @@
+## 🗞️ Get the reusable skill
+
+This front-page generator is now available as an installable AI-agent skill, **Daily News Front Page** — turn any day's verified world news into a finished newspaper front-page image in one prompt: https://www.agensi.io/skills/daily-news-front-page-today-s-world-news-in-one-image
+
 # world-news-6-december-2026
 
 [![make.fun · news-image-20261206](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
